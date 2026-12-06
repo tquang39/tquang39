@@ -2,7 +2,7 @@
 
   <!-- Typing SVG Header -->
   <a href="https://github.com/tquang39">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Hi+there%2C+I'm+Luong+Quang+Tung+%F0%9F%91%8B;Aspiring+Backend+Engineer+%F0%9F%9A%80;Java+%26+Spring+Boot+Ecosystem+%E2%98%95;Math+%26+Optimization+Algorithms+%F0%9F%93%90;Building+Serverless+%26+Interactive+Webs+%E2%9A%A1" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Hi+there%2C+I'm+Luong+Quang+Tung+%F0%9F%91%8B;Mathematics+%26+Informatics+Student+%28MIM+-+HUS%29+%F0%9F%93%90;Building+Serverless+%26+Interactive+Web+Apps+%E2%9A%A1;TypeScript+%E2%80%A2+Cloudflare+Workers+%E2%80%A2+React+%26+3D+%F0%9F%9A%80;Exploring+Java+%26+Spring+Boot+Backend+%E2%98%95" alt="Typing SVG" />
   </a>
 
   <!-- Playful Bongo Cat Animation -->
@@ -10,7 +10,7 @@
   <img src="assets/bongo-cat.gif" width="130" alt="Bongo Cat" />
 
   <p>
-    <em>Harnessing the power of <strong>Mathematical Optimization & Statistics</strong> to architect high-performance, robust backend systems with <strong>Java & Spring Boot</strong>.</em>
+    <em>Bridging <strong>Mathematics, Applied Logic & Optimization</strong> with hands-on software engineering — shipping <strong>TypeScript serverless systems & interactive web experiences</strong> while building my foundation in <strong>Java & Spring Boot</strong>.</em>
   </p>
 
   <!-- Connect Badges -->
@@ -36,11 +36,11 @@
 ### 📌 About Me
 
 - 🎓 **Education:** Mathematics and Informatics student at VNU University of Science (MIM - HUS) based in Hanoi, Vietnam.
-- 🚀 **Core Focus:** Backend Engineering — deep diving into **Java**, **Spring Boot**, **Spring Security**, and **Database Performance Tuning**.
-- 📐 **Unique Edge:** Strong foundation in **Multivariate Statistical Analysis** and **Nonlinear Optimization models**, applied directly to algorithmic problem solving, complex system simulation, and data efficiency.
-- 🛠️ **Full-Cycle Engineering:** From building resilient serverless AI bots to designing immersive 3D interactive web experiences.
-- ⚡ **Engineering Principles:** *Clean code, solid logic, design patterns, and scalability.*
-- 💬 **Ask me about:** Java, Spring Framework, Database optimization, Operations Research & 3D Web Graphics.
+- 🚀 **What I Build:** Serverless backends (`Cloudflare Workers`, `Hono`, `D1 SQLite`) and math-driven interactive web applications (`TypeScript`, `React 19`, `Three.js`, `Vite`, `GSAP`).
+- 📐 **Mathematical Edge:** Grounded in **Applied Logic**, **Multivariate Statistical Analysis**, and **Nonlinear Optimization** — turning formal models into visual simulations, verification labs, and clean algorithms.
+- 🌱 **Currently Exploring:** Building deeper backend foundations in **Java**, **Spring Boot**, and relational SQL design.
+- ⚡ **Engineering Principles:** *Clean architecture, unit-tested core logic, zero-bloat deployments, and continuous learning.*
+- 💬 **Ask me about:** TypeScript, Cloudflare Workers, Interactive 3D & Math Web Apps, Applied Logic & Algorithms.
 
 ---
 
@@ -49,20 +49,19 @@
 <div align="center">
   <!-- Skill Icons Badge Grid -->
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,spring,hibernate,postgres,mysql,docker,ts,react,threejs,cloudflare,r,maven,git,idea&perline=14" alt="Tech Stack Icons" />
+    <img src="https://skillicons.dev/icons?i=ts,js,react,vite,threejs,cloudflare,firebase,vercel,vitest,sqlite,git,java,spring,r&perline=14" alt="Tech Stack Icons" />
   </a>
 </div>
 
 <br/>
 
-| Domain | Technologies & Frameworks |
+| Category | Technologies & Focus |
 | :--- | :--- |
-| **Backend & Core** | `Java` • `Spring Boot` • `Spring Security` • `Hibernate / JPA` • `RESTful APIs` |
-| **Serverless & Cloud** | `Cloudflare Workers` • `Hono` • `Cloudflare D1 (SQLite)` • `Cron Triggers` • `LLM Integration` |
-| **Databases & Storage** | `PostgreSQL` • `MySQL` • `Database Indexing & Query Tuning` |
-| **Frontend & Creative Tech** | `TypeScript` • `React 19` • `Three.js (WebGL)` • `@react-three/fiber` • `GSAP Animation` |
-| **Math & Data Science** | `R` • `RStudio` • `Multivariate Statistics` • `Nonlinear Optimization` |
-| **DevOps & Environment** | `Docker` • `Git & GitHub` • `Apache Maven` • `Vitest` • `Postman` • `IntelliJ IDEA` |
+| **Serverless & Backend (Shipped)** | `TypeScript` • `Cloudflare Workers` • `Hono` • `Cloudflare D1 (SQLite)` • `Cron Triggers` • `Firebase` • `LLM API Integration` |
+| **Frontend & Interactive Systems** | `React 19` • `Vite` • `Three.js (WebGL)` • `@react-three/fiber` • `@react-three/drei` • `GSAP` • `HTML5 / CSS3` |
+| **Testing, Tooling & Deployment** | `Vitest` • `Git & GitHub` • `GitHub Actions / Pages` • `Vercel` • `Wrangler` |
+| **Math & Academic Foundations** | `Applied Logic (MC/DC)` • `Multivariate Statistics` • `Nonlinear Optimization` • `R / RStudio` |
+| **Currently Exploring (Backend)** | `Java` • `Spring Boot` • `RESTful APIs` • `Relational SQL` |
 
 ---
 
@@ -70,9 +69,10 @@
 
 | Project | Description | Stack | Links |
 | :--- | :--- | :--- | :---: |
-| **✨ 70th Anniversary Album** | Interactive 3D memory album featuring multi-dimensional viewports (Fibonacci sphere, Orbit ring, Spiral timeline) celebrating 70 years of the Faculty of Mathematics, Mechanics & Informatics. | `React 19` `Three.js` `GSAP` `TypeScript` `Vite` | [Repo](https://github.com/tquang39/70th-anniversary-album) • [Live Demo](https://tquang39.github.io/70th-anniversary-album/) |
-| **🍡 Ngăn Kẹo** | Frictionless Telegram bookmarking bot with AI-powered topic categorization and a 21:00 nightly digest. Serverless zero-cost architecture with 114 unit tests. | `Cloudflare Workers` `Hono` `D1 SQLite` `TypeScript` | [Repo](https://github.com/tquang39/ngankeo) |
-| **🌐 Personal Portfolio** | Personal portfolio website showcasing engineering profile, core backend tech stack, and featured projects. | `HTML5` `CSS3` `JavaScript` `GitHub Pages` | [Repo](https://github.com/tquang39/Personal-Porfolio) • [Live Demo](https://tquang39.github.io/Personal-Porfolio/) |
+| **🧪 MC/DC AEB Interactive Lab** | Interactive safety-critical verification lab simulating **Unique-Cause MC/DC** coverage on an Autonomous Emergency Braking (AEB) system, featuring a 3D Boolean hypercube `{0,1}³`, logic masking lab, and fault mutation engine. | `TypeScript` `React 19` `Vite` `GSAP` `Firebase` `Vitest` | [Repo](https://github.com/tquang39/mcdc-aeb-lab) • [Live Demo](https://mcdc-aeb-lab.vercel.app) |
+| **🍡 Ngăn Kẹo** | Frictionless Telegram bookmarking bot with AI-powered topic categorization and a 21:00 nightly digest. Serverless zero-cost architecture with 114 unit tests. | `Cloudflare Workers` `Hono` `D1 SQLite` `TypeScript` `Vitest` | [Repo](https://github.com/tquang39/ngankeo) |
+| **✨ 70th Anniversary Album** | Interactive 3D memory album featuring multi-dimensional viewports (Fibonacci sphere, Orbit ring, Spiral timeline) celebrating 70 years of the Faculty of Mathematics, Mechanics & Informatics (MIM - HUS). | `React 19` `Three.js` `GSAP` `TypeScript` `Vite` | [Repo](https://github.com/tquang39/70th-anniversary-album) • [Live Demo](https://tquang39.github.io/70th-anniversary-album/) |
+| **🌐 Personal Portfolio** | Personal portfolio website showcasing engineering profile, skills, and selected projects. | `HTML5` `CSS3` `JavaScript` `GitHub Pages` | [Repo](https://github.com/tquang39/Personal-Porfolio) • [Live Demo](https://tquang39.github.io/Personal-Porfolio/) |
 
 ---
 
