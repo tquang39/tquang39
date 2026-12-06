@@ -24,12 +24,6 @@
     <a href="https://mail.google.com/mail/?view=cm&fs=1&to=tungquang2573@gmail.com" target="_blank">
       <img src="https://img.shields.io/badge/Gmail-Contact_Me-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
-    <a href="https://www.mancity.com" target="_blank">
-      <img src="https://img.shields.io/badge/Manchester_City-Cityzen-6CABDD?style=for-the-badge&logo=manchestercity&logoColor=white" alt="Man City" />
-    </a>
-    <a href="https://www.premierleague.com" target="_blank">
-      <img src="https://img.shields.io/badge/Premier_League-Enthusiast-3D195B?style=for-the-badge&logo=premierleague&logoColor=white" alt="Premier League" />
-    </a>
   </p>
 
 </div>
