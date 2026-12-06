@@ -34,8 +34,8 @@
 
 </div>
 
-<!-- Manchester City Curling Flight Animation -->
-<img src="assets/mancity-flight.svg" width="100%" alt="Manchester City Curving Flight" />
+<!-- 3D Dot-Matrix Santa Sleigh Animation -->
+<img src="assets/santa-sleigh.gif" width="100%" alt="Santa Sleigh 3D Dot-Matrix Animation" />
 
 ---
 
