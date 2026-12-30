@@ -72,8 +72,8 @@
 <table>
   <tr>
     <td>
-      <img src="https://img.shields.io/badge/Certificate%20of%20Recognition-VNU--HUS%20Student%20Association%20(MIM%20Club%2C%202026)-007ec6?style=flat-square" height="26" alt="Certificate of Recognition - VNU-HUS Student Association (MIM Club, 2026)" /><br/>
-      <img src="https://img.shields.io/badge/Certificate-Big%20Data%20Course%20SIC%20(Samsung%2C%202025)-fe7d37?style=flat-square" height="26" alt="Certificate - Big Data Course SIC (Samsung, 2025)" />
+      <a href="https://github.com/tquang39/tquang39/blob/main/assets/certificates/hus-mim-club-certificate-of-recognition.jpg" target="_blank"><img src="https://img.shields.io/badge/Certificate%20of%20Recognition-VNU--HUS%20Student%20Association%20(MIM%20Club%2C%202026)-007ec6?style=flat-square" height="26" alt="Certificate of Recognition - VNU-HUS Student Association (MIM Club, 2026)" /></a><br/>
+      <a href="https://github.com/tquang39/tquang39/blob/main/assets/certificates/samsung-innovation-campus-big-data.pdf" target="_blank"><img src="https://img.shields.io/badge/Certificate-Big%20Data%20Course%20SIC%20(Samsung%2C%202025)-fe7d37?style=flat-square" height="26" alt="Certificate - Big Data Course SIC (Samsung, 2025)" /></a>
     </td>
   </tr>
 </table>
