@@ -67,14 +67,19 @@
 
 ---
 
-### 🏅 Certifications & Recognition
+### 🎯 Certificates
 
-| Certification / Award | Issuer | Date | Highlights |
-| :--- | :--- | :---: | :--- |
-| **Certificate of Recognition** *(Web Design & Development Member — MIM Club)* | VNU University of Science Student Association (HUS–VNU) | `09/2026` | Designed and developed web interfaces for Mathematics & Informatics Club activities and faculty events (`09/2025 – 09/2026`). |
-| **Samsung Innovation Campus (SIC) — Big Data Course** | Samsung Vietnam & LetuinEdu Vietnam | `09/2025` | Completed intensive Big Data training covering data preprocessing, exploratory analysis, and applied problem-solving on real-world datasets. |
+<table>
+  <tr>
+    <td>
+      <img src="https://img.shields.io/badge/Certificate%20of%20Recognition-VNU--HUS%20Student%20Association%20(MIM%20Club%2C%202026)-007ec6?style=flat-square" height="26" alt="Certificate of Recognition - VNU-HUS Student Association (MIM Club, 2026)" /><br/>
+      <img src="https://img.shields.io/badge/Certificate-Big%20Data%20Course%20SIC%20(Samsung%2C%202025)-fe7d37?style=flat-square" height="26" alt="Certificate - Big Data Course SIC (Samsung, 2025)" />
+    </td>
+  </tr>
+</table>
 
 ---
+
 ### 📊 GitHub Activity & Metrics
 
 <div align="center">
