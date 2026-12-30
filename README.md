@@ -64,8 +64,17 @@
 | **Tools & Math** | `Git & GitHub` • `Vitest` • `Vercel` • `R` • `RStudio` |
 | **Currently Learning** | `Java` • `Spring Boot` • `SQL` |
 
+
 ---
 
+### 🏅 Certifications & Recognition
+
+| Certification / Award | Issuer | Date | Highlights |
+| :--- | :--- | :---: | :--- |
+| **Certificate of Recognition** *(Web Design & Development Member — MIM Club)* | VNU University of Science Student Association (HUS–VNU) | `09/2026` | Designed and developed web interfaces for Mathematics & Informatics Club activities and faculty events (`09/2025 – 09/2026`). |
+| **Samsung Innovation Campus (SIC) — Big Data Course** | Samsung Vietnam & LetuinEdu Vietnam | `09/2025` | Completed intensive Big Data training covering data preprocessing, exploratory analysis, and applied problem-solving on real-world datasets. |
+
+---
 ### 📊 GitHub Activity & Metrics
 
 <div align="center">
