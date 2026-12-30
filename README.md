@@ -66,17 +66,6 @@
 
 ---
 
-### 🚀 Projects
-
-| Project | Description | Stack | Links |
-| :--- | :--- | :--- | :---: |
-| **🧪 MC/DC AEB Lab** | Web lab illustrating MC/DC logic coverage for an AEB braking system. | `TypeScript` `React` `Vite` `Vitest` | [Repo](https://github.com/tquang39/mcdc-aeb-lab) • [Live Demo](https://mcdc-aeb-lab.vercel.app) |
-| **🍡 Ngăn Kẹo** | Telegram bookmarking bot with AI topic tagging and a 21:00 nightly digest. | `TypeScript` `Cloudflare Workers` `Hono` `D1 SQLite` | [Repo](https://github.com/tquang39/ngankeo) |
-| **✨ 70th Anniversary Album** | Online photo album celebrating 70 years of MIM - HUS (1956–2026). | `TypeScript` `React` `Vite` | [Repo](https://github.com/tquang39/70th-anniversary-album) • [Live Demo](https://tquang39.github.io/70th-anniversary-album/) |
-| **🌐 Personal Portfolio** | Personal portfolio website. | `HTML` `CSS` `JavaScript` `GitHub Pages` | [Repo](https://github.com/tquang39/Personal-Portfolio) • [Live Demo](https://tquang39.github.io/Personal-Portfolio/) |
-
----
-
 ### 📊 GitHub Activity & Metrics
 
 <div align="center">
